@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RateLimiter.Core", "RateLimiter.Core\RateLimiter.Core.csproj", "{D4CB0520-8B2B-4BC2-B4EC-DEDFF63DE9C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RateLimiter.Demo", "RateLimiter.Demo\RateLimiter.Demo.csproj", "{EEAC327B-7017-40C8-9447-0B5C8AFBAC0F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RateLimiter.Tests", "RateLimiter.Tests\RateLimiter.Tests.csproj", "{D6D6736C-15F1-46DC-BA08-4D0728500359}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D4CB0520-8B2B-4BC2-B4EC-DEDFF63DE9C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4CB0520-8B2B-4BC2-B4EC-DEDFF63DE9C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4CB0520-8B2B-4BC2-B4EC-DEDFF63DE9C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4CB0520-8B2B-4BC2-B4EC-DEDFF63DE9C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EEAC327B-7017-40C8-9447-0B5C8AFBAC0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEAC327B-7017-40C8-9447-0B5C8AFBAC0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEAC327B-7017-40C8-9447-0B5C8AFBAC0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEAC327B-7017-40C8-9447-0B5C8AFBAC0F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6D6736C-15F1-46DC-BA08-4D0728500359}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6D6736C-15F1-46DC-BA08-4D0728500359}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6D6736C-15F1-46DC-BA08-4D0728500359}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6D6736C-15F1-46DC-BA08-4D0728500359}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

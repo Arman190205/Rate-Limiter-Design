@@ -1,0 +1,42 @@
+## Visual Studio Core
+.vs/
+[Dd]ebug/
+[Dd]ebugPS/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio Launch Settings
+Properties/launchSettings.json
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Mono Auto Generated Files
+mono_crash.*
+
+## xUnit Test Outputs
+TestResults/
+
+## Rider / JetBrains IDEs
+.idea/
+*.sln.iml
+
+## VS Code
+.vscode/
+
+## Windows OS Metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
